@@ -1,0 +1,59 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: #F5E8DC; /* Warna krem sesuai video */
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    color: #5C4033;
+    overflow: hidden;
+}
+
+#mainDiv {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+#loveHeart {
+    position: relative;
+    width: 670px;
+    height: 625px;
+}
+
+#garden {
+    width: 100%;
+    height: 100%;
+}
+
+#words {
+    position: absolute;
+    width: 300px;
+    height: 150px;
+    top: 200px;
+    left: 80px;
+    text-align: center;
+}
+
+#messages {
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+#elapseClock {
+    font-size: 18px;
+    margin-top: 10px;
+    color: #d14d4d;
+    font-weight: bold;
+}
+
+#loveu {
+    margin-top: 20px;
+}
+
+.signature {
+    margin-top: 10px;
+    font-style: italic;
+    font-weight: bold;
+}
